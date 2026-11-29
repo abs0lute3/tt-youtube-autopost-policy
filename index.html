@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok to YouTube Autopost</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:42rem;margin:3rem auto;padding:0 1.25rem;line-height:1.65;color:#1a1a1a}
+h1{font-size:1.6rem;margin-bottom:.25rem}
+.sub{color:#666;margin-top:0}
+ul{padding-left:1.2rem}
+code{background:#f2f2f2;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>TikTok to YouTube Autopost</h1>
+<p class="sub">A personal single-user automation tool</p>
+
+<p>This is a private automation tool, operated by one person for one channel. It copies
+videos that the operator has already posted to their own TikTok account
+(<code>@qwilner</code>) onto the operator's own YouTube channel.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Reads the operator's public TikTok feed.</li>
+  <li>Downloads each new video to the machine or GitHub Actions runner doing the work.</li>
+  <li>Uploads that video to the operator's own YouTube channel with a title taken from the
+      original caption and tags written for that video.</li>
+  <li>Starts a YouTube Studio notification for the channel owner after publishing.</li>
+  <li>Records which videos were already handled so nothing is uploaded twice.</li>
+</ul>
+
+<h2>Who it is for</h2>
+<p>The tool has exactly one user: the owner of the TikTok account and the YouTube channel.
+It is not distributed, has no other users, and does not accept sign-ups. Its Google OAuth
+client exists only so the tool can call the YouTube Data API v3 on the owner's behalf.</p>
+
+<h2>Data</h2>
+<p>The only Google data it touches is the owner's own YouTube upload permission. No Google
+user data is collected, stored on a server, or shared with anyone. See the
+<a href="privacy.html">privacy policy</a> for details.</p>
+</body>
+</html>
